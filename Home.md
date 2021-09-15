@@ -52,3 +52,21 @@ From the downloaded PING folder, open PING_run.R. Begin by setting the parameter
 **shortNameDelim** - if sample IDs are very long, you can set a delimiter to shorten them (ID will be characters before delim, ID's must be unique or else there will be an error)
 
 Now you can run the script from beginning to end. The first function that you can expect to require some processing time will be the extractor (line 77). After this step, it can be helpful to check the sizes of your extracted files in your results directory. Extracted files that are larger than 1GB or smaller than 20MB are likely to fail, so you may want to consider trimming the larger files and discarding the smaller ones.
+
+## Final Results 
+
+Copy number output can be found at [resultsDirectory]/manualCopyNumberFrame.csv
+
+Genotype output can be found at [resultsDirectory]/finalAlleleCalls.csv
+
+Aligned SNP tables can be found in [resultsDirectory]/alignmentFiles/[sampleID]/iterAlign/
+
+Copy number graphs can be found in [resultsDirectory]/copyPlots/
+
+### Unresolved genotypes
+
+If PING is unable to perfectly match aligned SNPs to known KIR allele sequences an unresolved call will be produced.
+
+Unresolved genotype information can be found in [resultsDirectory]/iterAlleleCalls.csv, where the closest allele match is recorded along with the mismatched SNP information in the following format: [closest_matched_allele]$[exon]_[position].[nucleotide]
+
+Where closest matched allele is the allele genotyping that best matches the aligned SNPs, nucleotide denotes the mismatched nucleotide located at the indicated exon and position within the exon. Multiple mismatched SNPs are connected with the ^ symbol.
