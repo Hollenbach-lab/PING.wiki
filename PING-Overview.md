@@ -56,7 +56,7 @@ Now you can run the script from beginning to end. The first function that you ca
 ## Data Preparation 
 - Only targeted tequencing data is supported by PING at this time. You may get unexpected results using data from whole genome sequencing (WGS) and other methods.
 - Extracted files that are larger than 1GB or smaller than 20MB are likely to fail, so you may want to check the extractedFastq/ folder and consider trimming the larger files and discarding the smaller ones.
-- PING is designed to work with data from subjects of the same or similar ancestries. If your sample population has largely varied ancestry, you may encounter difficulty during the copy thresholding step (see Manual Copy Thresholding for more details). Consider dividing your population into distinct ancestries and running each group through PING separately.   
+- PING is designed to work with data from subjects of the same or similar ancestries. If your sample population has largely varied ancestry, you may encounter difficulty during the copy thresholding step (see the copy number thresholding section for more details). Consider dividing your population into distinct ancestries and running each group through PING separately.   
 
 ## Final Results 
 
