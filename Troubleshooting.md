@@ -1,5 +1,6 @@
 ## Marking samples as failure 
-If a sample keeps returning errors and you would like to skip past it, you can mark it as a failure and move on. 
+If a sample keeps returning errors and you would like to skip past it, you can mark it as a failure and move on.
+ 
 ` 
 sampleList[1:5] <- ping_allele(sampleList[1:5]) 
 `
