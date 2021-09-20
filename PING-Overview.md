@@ -54,7 +54,7 @@ From the downloaded PING folder, open PING_run.R. Begin by setting the parameter
 Now you can run the script from beginning to end. The first function that you can expect to require some processing time will be the extractor (line 77). After this step, it can be helpful to check the sizes of your extracted files in your results directory. 
 
 ## Data Preparation 
-- Only targeted tequencing data is supported by PING at this time. You may get unexpected results using data from whole genome sequencing (WGS) and other methods.
+- Only targeted sequencing data is supported by PING at this time. You may get unexpected results using data from whole genome sequencing (WGS) and other methods.
 - Extracted files that are larger than 1GB or smaller than 20MB are likely to fail, so you may want to check the extractedFastq/ folder and consider trimming the larger files and discarding the smaller ones.
 - PING is designed to work with data from subjects of the same or similar ancestries. If your sample population has largely varied ancestry, you may encounter difficulty during the copy thresholding step (see the copy number thresholding section for more details). Consider dividing your population into distinct ancestries and running each group through PING separately.   
 
